@@ -102,7 +102,7 @@
     "@babel/plugin-proposal-object-rest-spread": "^7.5.5",
     "@babel/plugin-transform-arrow-functions": "^7.2.0",
     "@babel/preset-env": "^7.5.5",
-    "browser-sync": "^2.26.7",
+    "browser-sync": "^2.29.3",
     "chalk": "^2.4.2",
     "dcf": "git+https://github.com/d-c-n/dcf.git",
     "del": "^5.1.0",
